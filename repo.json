@@ -1,0 +1,18 @@
+{
+  "name": "秋名山源",
+  "description": "自建 jinsb 源，用于发布自行编写的 JavaScript 插件。",
+  "icon": "icon.png",
+  "packages": [
+    {
+      "id": "com.qiumingshan.dockclear",
+      "name": "Dock 透明",
+      "version": "1.0.0",
+      "author": "秋名山",
+      "description": "把 Dock 的毛玻璃底板设为透明，露出下面的桌面。",
+      "section": "示例",
+      "file": "packages/com.qiumingshan.dockclear-1.0.0.json",
+      "sha256": "ebc5ab92f47f1ee7f2957a09ddba596df6280788a1ff2887b6d77fdfc08aea61",
+      "icon": "icons/com.qiumingshan.dockclear.png"
+    }
+  ]
+}
