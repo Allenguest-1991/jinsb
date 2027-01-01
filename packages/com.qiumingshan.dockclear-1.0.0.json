@@ -1,0 +1,30 @@
+{
+  "id": "com.qiumingshan.dockclear",
+  "name": "Dock 透明",
+  "version": "1.0.0",
+  "author": "秋名山",
+  "description": "把 Dock 的毛玻璃底板设为透明，露出下面的桌面。",
+  "section": "示例",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "启用",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "alpha",
+      "title": "不透明度",
+      "kind": "slider",
+      "default": 20,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "kind": "note",
+      "title": "把滑块调到 0 是完全透明。在 App 里关掉这个插件，Dock 会恢复原样。"
+    }
+  ],
+  "script": "// Dock 透明 —— jinsb 示例插件\n// 只用 README 里给出的 views() 与 SBFloatingDockPlatterView 类名，不 hook 高频方法。\n\nlet active = true;   // App 里这个插件的总开关\n\nconst apply = () => {\n    try {\n        const on = active && pref(\"enabled\") !== false;\n        const a = on ? Number(pref(\"alpha\")) / 100 : 1;\n        const list = views(\"SBFloatingDockPlatterView\");\n        for (const v of list) v.setAlpha_(a);\n        return list.length;\n    } catch (e) {\n        log(\"Dock 透明：应用失败\", e);\n        return -1;\n    }\n};\n\nlog(\"Dock 透明已加载 ·\", device.model, \"· iOS\", device.system);\n\napply();\nevery(1, apply);          // Dock 重建后 1 秒内会被重新应用\nonPrefs(apply);           // 设置改动立即生效\nonSwitch(on => { active = on; apply(); });\n"
+}
