@@ -13,6 +13,17 @@
       "file": "packages/com.qiumingshan.dockclear-1.0.0.json",
       "sha256": "ebc5ab92f47f1ee7f2957a09ddba596df6280788a1ff2887b6d77fdfc08aea61",
       "icon": "icons/com.qiumingshan.dockclear.png"
+    },
+    {
+      "id": "com.qiumingshan.wx.norevoke",
+      "name": "防撤回",
+      "version": "1.0.0",
+      "author": "秋名山",
+      "description": "拦掉微信的撤回处理，对方撤回后消息留在原处，不会变成「撤回了一条消息」。",
+      "section": "微信",
+      "app": "com.tencent.xin",
+      "file": "packages/com.qiumingshan.wx.norevoke-1.0.0.json",
+      "sha256": "277ec0229c9515f31afe2054e826237dc177a9a02c848ea875ebd2d63d943eb9"
     }
   ]
 }
